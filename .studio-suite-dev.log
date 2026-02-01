@@ -1,0 +1,34 @@
+
+> studio-suite@0.1.0 dev
+> next dev
+
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /data/data/com.termux/files/home/package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * /data/data/com.termux/files/home/studio-suite/package-lock.json
+
+   ▲ Next.js 15.5.9
+   - Local:        http://localhost:3000
+   - Network:      http://10.137.149.28:3000
+
+ ✓ Starting...
+   Using tsconfig file: ./tsconfig.json
+ ✓ Ready in 3.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 15.8s (582 modules)
+(node:5799) Warning: `--localstorage-file` was provided without a valid path
+(Use `node --trace-warnings ...` to show where the warning was created)
+ GET / 200 in 19793ms
+ GET / 200 in 856ms
+ GET / 200 in 871ms
+ GET / 200 in 316ms
+ GET / 200 in 511ms
+ GET / 200 in 584ms
+ GET / 200 in 935ms
+ GET / 200 in 1463ms
+ GET / 200 in 1065ms
+ GET / 200 in 613ms
+ GET / 200 in 1486ms
+ GET / 200 in 2171ms
